@@ -1,0 +1,9 @@
+.research-source {
+   color: #b0c4c4;
+}
+.research-source a:hover,
+.research-source a:focus-visible,
+.research-home:hover,
+.research-home:focus-visible {
+   color: #65cfa2;
+}
