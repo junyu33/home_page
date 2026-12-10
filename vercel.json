@@ -6,6 +6,12 @@
   },
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.junyu33.me" }],
+      "destination": "https://junyu33.me/",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "has": [{ "type": "host", "value": "www.junyu33.me" }],
       "destination": "https://junyu33.me/",
