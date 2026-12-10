@@ -4,6 +4,25 @@
       "NODE_VERSION": "22"
     }
   },
+  "redirects": [
+    {
+      "source": "/index.html",
+      "has": [{ "type": "host", "value": "www.junyu33.me" }],
+      "destination": "https://junyu33.me/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.junyu33.me" }],
+      "destination": "https://junyu33.me/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
